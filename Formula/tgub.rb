@@ -24,9 +24,10 @@ class Tgub < Formula
     sha256 "e7bdbfdb5497da4c07dfd35530e1a902659db6ff241e39d9953cad06ebd0ae75"
   end
 
+  # The 1.46.0 sdist is missing hatch_build.py and cannot be built; the pure-Python wheel works everywhere.
   resource "telethon" do
-    url "https://files.pythonhosted.org/packages/e4/e9/b0a7b4af3ad1302845cce64e62cfd9040d6ae2d8b49c391a51dddc347eea/telethon-1.46.0.tar.gz"
-    sha256 "8357f5719376a9c1ddf0999136a44594a5b21b453647f1e146c169483b6a67df"
+    url "https://files.pythonhosted.org/packages/82/33/30d84b58c52231ae6b3e6b918cee4a8a040338eef814e4e57217e849f18a/telethon-1.46.0-py3-none-any.whl"
+    sha256 "c56e55e4a1f95fde556fe13459a542fc758e8ba501c0bf76f2fc5d8409fa81cb"
   end
 
   def install
