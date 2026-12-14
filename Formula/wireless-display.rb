@@ -6,7 +6,6 @@ class WirelessDisplay < Formula
   sha256 "704300686135f4d906bf1807e547072cce4c1657a6468a89e244f02dbba37c0e"
   license "MIT"
 
-  depends_on :macos
   depends_on macos: :ventura
 
   def install
